@@ -12,51 +12,37 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Naysa =====
-[1]Naysa       |09:27:09 | 07-12-2026| login OK @znaysaa | score=4300 rank=1243
-[1]Naysa       |09:27:09 | 07-12-2026| serverTime=2026-12-07T09:27:09.000Z local=2026-12-07T09:27:09.534Z
+[1]Naysa       |11:38:49 | 08-12-2026| login OK @znaysaa | score=4400 rank=1125
+[1]Naysa       |11:38:49 | 08-12-2026| serverTime=2026-12-08T11:38:49.000Z local=2026-12-08T11:38:49.310Z
 --> [1]Naysa menjalankan: Claim Daily
-[1]Naysa       |09:27:11 | 07-12-2026| daily: OK +10 poin score=4310
---> [1]Naysa menjalankan: Auto All Tasks (9 pending)
-[1]Naysa       |09:27:12 | 07-12-2026| [1/9] 6a967d73 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6a967d73-a4ad-44ff-b66f-67ab3e82d9cd","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212985230786948 | proof=https://x.com/znaysaa/status/2129869903706729177
-[1]Naysa       |09:27:12 | 07-12-2026| delay 10s...
-[1]Naysa       |09:27:24 | 07-12-2026| [2/9] 2c9d022a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6a967d73-a4ad-44ff-b66f-67ab3e82d9cd","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212985230786948 | proof=https://x.com/znaysaa/status/2129869746753003343
-[1]Naysa       |09:27:24 | 07-12-2026| delay 10s...
-[1]Naysa       |09:27:36 | 07-12-2026| [3/9] 55982424 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6a967d73-a4ad-44ff-b66f-67ab3e82d9cd","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212985230786948 | proof=https://x.com/znaysaa/status/2129869855384762321
-[1]Naysa       |09:27:36 | 07-12-2026| delay 10s...
-[1]Naysa       |09:27:47 | 07-12-2026| [4/9] 233dd528 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6a967d73-a4ad-44ff-b66f-67ab3e82d9cd","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212985230786948 | proof=https://x.com/znaysaa/status/2129870092841061563
-[1]Naysa       |09:27:47 | 07-12-2026| delay 10s...
-[1]Naysa       |09:27:59 | 07-12-2026| [5/9] 287ba7b3 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6a967d73-a4ad-44ff-b66f-67ab3e82d9cd","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212985230786948 | proof=https://x.com/znaysaa/status/2129870002914278975
-[1]Naysa       |09:27:59 | 07-12-2026| delay 10s...
-[1]Naysa       |09:28:11 | 07-12-2026| [6/9] f630767f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6a967d73-a4ad-44ff-b66f-67ab3e82d9cd","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212985230786948 | proof=https://x.com/znaysaa/status/2129870302818517483
-[1]Naysa       |09:28:11 | 07-12-2026| delay 10s...
-[1]Naysa       |09:28:22 | 07-12-2026| [7/9] 6b35f643 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6a967d73-a4ad-44ff-b66f-67ab3e82d9cd","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212985230786948 | proof=https://x.com/znaysaa/status/2129870013556428510
-[1]Naysa       |09:28:22 | 07-12-2026| delay 10s...
-[1]Naysa       |09:28:34 | 07-12-2026| [8/9] 37988698 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6a967d73-a4ad-44ff-b66f-67ab3e82d9cd","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212985230786948 | proof=https://x.com/znaysaa/status/2129870082748658396
-[1]Naysa       |09:28:34 | 07-12-2026| delay 10s...
-[1]Naysa       |09:28:46 | 07-12-2026| [9/9] 4242165a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6a967d73-a4ad-44ff-b66f-67ab3e82d9cd","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212985230786948 | proof=https://x.com/znaysaa/status/2129870383049801756
-[1]Naysa       |09:28:46 | 07-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Naysa       |09:28:47 | 07-12-2026| [1/1] 6a967d73 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"6a967d73-a4ad-44ff-b66f-67ab3e82d9cd","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129852307869487 | proof=https://x.com/znaysaa/status/2129870229996758279
+[1]Naysa       |11:38:50 | 08-12-2026| daily: OK +10 poin score=4410
+--> [1]Naysa menjalankan: Auto All Tasks (2 pending)
+[1]Naysa       |11:38:51 | 08-12-2026| [1/2] fbadb2a5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"fbadb2a5-9871-4171-aefa-86500a817505","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213026161653733 | proof=https://x.com/znaysaa/status/2130265310982976244
+[1]Naysa       |11:38:51 | 08-12-2026| delay 10s...
+[1]Naysa       |11:39:02 | 08-12-2026| [2/2] bdc9dfa9 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"fbadb2a5-9871-4171-aefa-86500a817505","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213026161653733 | proof=https://x.com/znaysaa/status/2130265609032943258
+[1]Naysa       |11:39:02 | 08-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Naysa       |11:39:03 | 08-12-2026| [1/1] fbadb2a5 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"fbadb2a5-9871-4171-aefa-86500a817505","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2130261616537338 | proof=https://x.com/znaysaa/status/2130265383449813444
 --> [1]Naysa menjalankan: Watch Anime
-[1]Naysa       |09:28:47 | 07-12-2026| watch: semua video sudah completed
+[1]Naysa       |11:39:03 | 08-12-2026| watch: semua video sudah completed
 --> [1]Naysa menjalankan: Read Article
-[1]Naysa       |09:28:49 | 07-12-2026| news: 38/38 artikel selesai dibaca
-[1]Naysa       |09:28:50 | 07-12-2026| mint eligibility: {"userId":"1711073400981221376","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Naysa       |09:28:50 | 07-12-2026| news: semua artikel sudah dibaca
+[1]Naysa       |11:39:05 | 08-12-2026| news: 38/38 artikel selesai dibaca
+[1]Naysa       |11:39:05 | 08-12-2026| mint eligibility: {"userId":"1711073400981221376","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Naysa       |11:39:05 | 08-12-2026| news: semua artikel sudah dibaca
 --> [1]Naysa menjalankan: Quiz Anime
 --> [1]Naysa menjalankan: Music Missions (realtime, bisa lama!)
-[1]Naysa       |09:28:51 | 07-12-2026| music: kedua misi sudah tercapai, stop
-[1]Naysa       |09:28:52 | 07-12-2026| mission music-listens-10: sudah diklaim
-[1]Naysa       |09:28:52 | 07-12-2026| mission music-minutes-30: sudah diklaim
-[1]Naysa       |09:28:52 | 07-12-2026| mission anime-completed-3: sudah diklaim
+[1]Naysa       |11:39:06 | 08-12-2026| music: kedua misi sudah tercapai, stop
+[1]Naysa       |11:39:07 | 08-12-2026| mission music-listens-10: sudah diklaim
+[1]Naysa       |11:39:07 | 08-12-2026| mission music-minutes-30: sudah diklaim
+[1]Naysa       |11:39:07 | 08-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Naysa menjalankan: Claim Missions
-[1]Naysa       |09:28:52 | 07-12-2026| mission music-listens-10: sudah diklaim
-[1]Naysa       |09:28:52 | 07-12-2026| mission music-minutes-30: sudah diklaim
-[1]Naysa       |09:28:52 | 07-12-2026| mission anime-completed-3: sudah diklaim
+[1]Naysa       |11:39:07 | 08-12-2026| mission music-listens-10: sudah diklaim
+[1]Naysa       |11:39:07 | 08-12-2026| mission music-minutes-30: sudah diklaim
+[1]Naysa       |11:39:07 | 08-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Naysa menjalankan: Check Eligibility
 
 --- eligibility [1]Naysa ---
-  @znaysaa | score=4300 rank=1243
-  tasks    [#######-------------] 5/14
+  @znaysaa | score=4400 rank=1125
+  tasks    [##############------] 5/7
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -67,17 +53,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Naysa menjalankan: Read Manga
-[1]Naysa       |09:28:55 | 07-12-2026| manga: 0/13 chapter belum completed
+[1]Naysa       |11:39:09 | 08-12-2026| manga: 0/13 chapter belum completed
 --> [1]Naysa menjalankan: Get Gift
-[1]Naysa       |09:28:57 | 07-12-2026| gift: 3/12 belum diterima
-[1]Naysa       |09:28:57 | 07-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Naysa       |09:29:00 | 07-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Naysa       |09:29:02 | 07-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Naysa       |11:39:10 | 08-12-2026| gift: 3/12 belum diterima
+[1]Naysa       |11:39:11 | 08-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Naysa       |11:39:13 | 08-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Naysa       |11:39:16 | 08-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Naysa menjalankan: Setup Profile
-[1]Naysa       |09:29:05 | 07-12-2026| profile: bio="https://x.com/znaysaa" fav=yuki rewardAt=1791685552
-[1]Naysa       |09:29:05 | 07-12-2026| profile: bonus sudah diklaim, skip
+[1]Naysa       |11:39:18 | 08-12-2026| profile: bio="https://x.com/znaysaa" fav=yuki rewardAt=1791685552
+[1]Naysa       |11:39:18 | 08-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Naysa menjalankan: Bind Wallet
-[1]Naysa       |09:29:06 | 07-12-2026| wallet: sudah terikat E19Bd8ADTi... (solana)
+[1]Naysa       |11:39:19 | 08-12-2026| wallet: sudah terikat E19Bd8ADTi... (solana)
 
 == RINGKASAN ==
-- Naysa: daily=claimed | tasks OK 10/10 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Naysa: daily=claimed | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
