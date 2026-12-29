@@ -12,37 +12,39 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Naysa =====
-[1]Naysa       |11:37:21 | 27-12-2026| login OK @znaysaa | score=5070 rank=761
-[1]Naysa       |11:37:21 | 27-12-2026| serverTime=2026-12-27T11:37:21.000Z local=2026-12-27T11:37:21.468Z
+[1]Naysa       |13:20:04 | 29-12-2026| login OK @znaysaa | score=5120 rank=769
+[1]Naysa       |13:20:04 | 29-12-2026| serverTime=2026-12-29T13:20:04.000Z local=2026-12-29T13:20:04.838Z
 --> [1]Naysa menjalankan: Claim Daily
-[1]Naysa       |11:37:22 | 27-12-2026| daily: OK +10 poin score=5080
---> [1]Naysa menjalankan: Auto All Tasks (2 pending)
-[1]Naysa       |11:37:26 | 27-12-2026| [1/2] b2a10bb6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b2a10bb6-d4fe-4c51-8c67-d844d8ad6dca","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213711777108761 | proof=https://x.com/znaysaa/status/2137150345843027584
-[1]Naysa       |11:37:26 | 27-12-2026| delay 10s...
-[1]Naysa       |11:37:41 | 27-12-2026| [2/2] d75d18d3 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/znaysaa/status/2137150423108112905
-[1]Naysa       |11:37:41 | 27-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Naysa       |11:37:42 | 27-12-2026| [1/1] b2a10bb6 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/znaysaa/status/2137150669932802612
+[1]Naysa       |13:20:06 | 29-12-2026| daily: OK +10 poin score=5130
+--> [1]Naysa menjalankan: Auto All Tasks (3 pending)
+[1]Naysa       |13:20:07 | 29-12-2026| [1/3] 6c65a8ab (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6c65a8ab-4a96-469e-85c9-4aa011f59776","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213785869551422 | proof=https://x.com/znaysaa/status/2137900938222588714
+[1]Naysa       |13:20:07 | 29-12-2026| delay 10s...
+[1]Naysa       |13:20:19 | 29-12-2026| [2/3] cb02dbc1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6c65a8ab-4a96-469e-85c9-4aa011f59776","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213785869551422 | proof=https://x.com/znaysaa/status/2137900965588227056
+[1]Naysa       |13:20:19 | 29-12-2026| delay 10s...
+[1]Naysa       |13:20:31 | 29-12-2026| [3/3] ba87bd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6c65a8ab-4a96-469e-85c9-4aa011f59776","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213785869551422 | proof=https://x.com/znaysaa/status/2137901152566146136
+[1]Naysa       |13:20:31 | 29-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Naysa       |13:20:32 | 29-12-2026| [1/1] 6c65a8ab (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"6c65a8ab-4a96-469e-85c9-4aa011f59776","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2137858695514227 | proof=https://x.com/znaysaa/status/2137901054244912933
 --> [1]Naysa menjalankan: Watch Anime
-[1]Naysa       |11:37:43 | 27-12-2026| watch ERROR: watch-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Naysa       |13:20:32 | 29-12-2026| watch: semua video sudah completed
 --> [1]Naysa menjalankan: Read Article
-[1]Naysa       |11:37:45 | 27-12-2026| news: 38/38 artikel selesai dibaca
-[1]Naysa       |11:37:45 | 27-12-2026| mint eligibility: {"userId":"1711073400981221376","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Naysa       |11:37:45 | 27-12-2026| news: semua artikel sudah dibaca
+[1]Naysa       |13:20:33 | 29-12-2026| news: 38/38 artikel selesai dibaca
+[1]Naysa       |13:20:34 | 29-12-2026| mint eligibility: {"userId":"1711073400981221376","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Naysa       |13:20:34 | 29-12-2026| news: semua artikel sudah dibaca
 --> [1]Naysa menjalankan: Quiz Anime
 --> [1]Naysa menjalankan: Music Missions (realtime, bisa lama!)
-[1]Naysa       |11:37:47 | 27-12-2026| music: kedua misi sudah tercapai, stop
-[1]Naysa       |11:37:47 | 27-12-2026| mission music-listens-10: sudah diklaim
-[1]Naysa       |11:37:47 | 27-12-2026| mission music-minutes-30: sudah diklaim
-[1]Naysa       |11:37:47 | 27-12-2026| mission anime-completed-3: sudah diklaim
+[1]Naysa       |13:20:35 | 29-12-2026| music: kedua misi sudah tercapai, stop
+[1]Naysa       |13:20:35 | 29-12-2026| mission music-listens-10: sudah diklaim
+[1]Naysa       |13:20:35 | 29-12-2026| mission music-minutes-30: sudah diklaim
+[1]Naysa       |13:20:35 | 29-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Naysa menjalankan: Claim Missions
-[1]Naysa       |11:37:47 | 27-12-2026| mission music-listens-10: sudah diklaim
-[1]Naysa       |11:37:47 | 27-12-2026| mission music-minutes-30: sudah diklaim
-[1]Naysa       |11:37:47 | 27-12-2026| mission anime-completed-3: sudah diklaim
+[1]Naysa       |13:20:35 | 29-12-2026| mission music-listens-10: sudah diklaim
+[1]Naysa       |13:20:35 | 29-12-2026| mission music-minutes-30: sudah diklaim
+[1]Naysa       |13:20:35 | 29-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Naysa menjalankan: Check Eligibility
 
 --- eligibility [1]Naysa ---
-  @znaysaa | score=5070 rank=761
-  tasks    [############--------] 3/5
+  @znaysaa | score=5120 rank=769
+  tasks    [#############-------] 5/8
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -53,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Naysa menjalankan: Read Manga
-[1]Naysa       |11:37:49 | 27-12-2026| manga: 0/13 chapter belum completed
+[1]Naysa       |13:20:38 | 29-12-2026| manga: 0/13 chapter belum completed
 --> [1]Naysa menjalankan: Get Gift
-[1]Naysa       |11:37:51 | 27-12-2026| gift: 3/12 belum diterima
-[1]Naysa       |11:37:51 | 27-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Naysa       |11:37:54 | 27-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Naysa       |11:37:56 | 27-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Naysa       |13:20:40 | 29-12-2026| gift: 3/12 belum diterima
+[1]Naysa       |13:20:41 | 29-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Naysa       |13:20:43 | 29-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Naysa       |13:20:46 | 29-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Naysa menjalankan: Setup Profile
-[1]Naysa       |11:37:59 | 27-12-2026| profile: bio="https://x.com/znaysaa" fav=yuki rewardAt=1791685552
-[1]Naysa       |11:37:59 | 27-12-2026| profile: bonus sudah diklaim, skip
+[1]Naysa       |13:20:48 | 29-12-2026| profile: bio="https://x.com/znaysaa" fav=yuki rewardAt=1791685552
+[1]Naysa       |13:20:48 | 29-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Naysa menjalankan: Bind Wallet
-[1]Naysa       |11:37:59 | 27-12-2026| wallet: sudah terikat E19Bd8ADTi... (solana)
+[1]Naysa       |13:20:49 | 29-12-2026| wallet: sudah terikat E19Bd8ADTi... (solana)
 
 == RINGKASAN ==
-- Naysa: daily=claimed | tasks OK 1/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Naysa: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
